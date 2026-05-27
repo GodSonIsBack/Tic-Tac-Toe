@@ -1,0 +1,11 @@
+/* App.css — minimal root wrapper, all design tokens live in index.css */
+#root {
+  max-width: 900px;
+  margin: 0 auto;
+  padding: 1.5rem 1rem 3rem;
+  text-align: center;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 1.5rem;
+}
