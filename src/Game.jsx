@@ -88,8 +88,6 @@ function Confetti({ active }) {
     </div>
   );
 }
-
-// ─── Main Game ────────────────────────────────────────────
 function Game() {
   const [history, setHistory] = useState([Array(9).fill(null)]);
   const [currMove, setCurrMove] = useState(0);
@@ -231,7 +229,7 @@ function Game() {
             <div className={`status-badge ${statusClass}`}>
               {!gameOver && !aiThinking && <span className="status-indicator" />}
               {aiThinking
-                ? <span className="thinking"><span/><span/><span/></span>
+                ? <span className="thinking"><span /><span /><span /></span>
                 : statusText}
             </div>
 
